@@ -10,7 +10,7 @@
 
 ## Problem Statement
 
-<!-- Write the problem in your own words -->
+Given an array of integers `nums` and an integer `target`, return the indices of the two numbers whose sum equals the target.
 
 ---
 
@@ -22,67 +22,6 @@ https://leetcode.com/problems/two-sum/
 
 ## Constraints
 
----
-
-## Brute Force Approach
-
-### Idea
-
-### Algorithm
-
-### Complexity
-
-- Time:
-- Space:
-
----
-
-## Optimal Approach
-
-### Idea
-
-### Algorithm
-
-### Complexity
-
-- Time:
-- Space:
-
----
-
-## Python Implementation
-
-See `solution.py`
-
----
-
-## Dry Run
-
-Input:
-
-```
-nums = [2,7,11,15]
-target = 9
-```
-
-Step-by-step execution.
-
----
-
-## Edge Cases
-
----
-
-## Common Mistakes
-
----
-
-## Key Takeaways
-
----
-
-## Similar Problems
-
-- Two Sum II
-- 3Sum
-- 4Sum
+- 2 <= nums.length <= 10⁴
+- -10⁹ <= nums[i] <= 10⁹
+- Only one valid answer exists.
