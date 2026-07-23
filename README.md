@@ -1,22 +1,50 @@
 # Engineering Notes
 
-This repository documents my software engineering journey.
+A repository documenting my journey toward becoming a backend software engineer.
 
-The goal is not to collect solutions but to understand concepts deeply by documenting:
+## Purpose
 
-- LeetCode solutions
-- Backend engineering concepts
-- System design
+The objective of this repository is to build a deep understanding of computer science and software engineering through consistent practice and documentation.
+
+Instead of only solving problems, I document:
+
+- Data Structures & Algorithms
 - Python
 - SQL
-- Debugging case studies
+- FastAPI
+- Backend Development
+- System Design
 - Networking
 - Linux
-- Interview preparation
+- Debugging Case Studies
+- Interview Preparation
 
-Every note includes:
+## Repository Structure
+
+```
+leetcode/
+backend/
+python/
+sql/
+system-design/
+debugging/
+networking/
+linux/
+interviews/
+```
+
+## Documentation Format
+
+Each topic includes:
+
 - Problem
-- Solution
-- Complexity
+- Approach
+- Code
+- Time & Space Complexity
 - Trade-offs
-- What I learned
+- Common Mistakes
+- What I Learned
+
+## Goal
+
+Learn something new every day and document it clearly.
