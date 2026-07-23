@@ -1,12 +1,20 @@
 # Engineering Notes
 
-A repository documenting my journey toward becoming a backend software engineer.
+A collection of notes, implementations, and experiments documenting my journey toward becoming a backend software engineer.
+
+---
 
 ## Purpose
 
-The objective of this repository is to build a deep understanding of computer science and software engineering through consistent practice and documentation.
+This repository is my engineering knowledge base.
 
-Instead of only solving problems, I document:
+The goal is to build a deep understanding of software engineering by learning concepts, solving problems, implementing systems, and documenting everything along the way.
+
+Instead of simply collecting solutions, I focus on understanding **how**, **why**, and **when** different approaches work.
+
+---
+
+## Topics
 
 - Data Structures & Algorithms
 - Python
@@ -19,32 +27,51 @@ Instead of only solving problems, I document:
 - Debugging Case Studies
 - Interview Preparation
 
+---
+
 ## Repository Structure
 
 ```
-leetcode/
-backend/
-python/
-sql/
-system-design/
-debugging/
-networking/
-linux/
-interviews/
+engineering-notes/
+│
+├── leetcode/
+├── backend/
+├── python/
+├── sql/
+├── fastapi/
+├── system-design/
+├── debugging/
+├── networking/
+├── linux/
+└── interviews/
 ```
+
+---
 
 ## Documentation Format
 
-Each topic includes:
+Each topic is documented with:
 
-- Problem
+- Problem Statement
+- Intuition
 - Approach
-- Code
-- Time & Space Complexity
+- Implementation
+- Complexity Analysis
 - Trade-offs
 - Common Mistakes
-- What I Learned
+- Key Takeaways
+- References (when applicable)
 
-## Goal
+---
 
-Learn something new every day and document it clearly.
+## Goals
+
+- Build strong computer science fundamentals.
+- Improve backend engineering skills.
+- Develop consistent problem-solving habits.
+- Create a long-term engineering reference.
+- Document continuous learning through meaningful Git commits.
+
+---
+
+> "Learning is temporary. Documenting makes it permanent."
